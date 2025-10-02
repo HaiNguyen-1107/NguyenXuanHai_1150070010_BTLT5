@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="@dimen/margin_basex2"
+    android:id="@+id/main"
+    tools:context=".MainActivity">
+
+    <!-- Ảnh để áp dụng animation -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="@dimen/image_base"
+        android:layout_height="@dimen/image_base"
+        android:src="@drawable/logo"
+        android:layout_marginTop="120dp"
+        android:layout_marginBottom="300dp"/>
+
+    <!-- Hàng 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnFromXml"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/from_xml"/>
+
+        <Button
+            android:id="@+id/btnFromCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/from_code"/>
+    </LinearLayout>
+
+    <!-- Hàng 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/margin_base">
+
+        <Button
+            android:id="@+id/btnFadeInXml"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/fade_in"/>
+
+        <Button
+            android:id="@+id/btnFadeInCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/fade_in"/>
+    </LinearLayout>
+
+    <!-- Hàng 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/margin_base">
+
+        <Button
+            android:id="@+id/btnFadeOutXml"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/fade_out"/>
+
+        <Button
+            android:id="@+id/btnFadeOutCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/fade_out"/>
+    </LinearLayout>
+
+    <!-- Hàng 4 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/margin_base">
+
+        <Button
+            android:id="@+id/btnBlinkXml"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/blink"/>
+
+        <Button
+            android:id="@+id/btnBlinkCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/blink"/>
+    </LinearLayout>
+
+    <!-- Hàng 5 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/margin_base">
+
+        <Button
+            android:id="@+id/btnZoomInXml"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/zoom_in"/>
+
+        <Button
+            android:id="@+id/btnZoomInCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/zoom_in"/>
+    </LinearLayout>
+
+</LinearLayout>

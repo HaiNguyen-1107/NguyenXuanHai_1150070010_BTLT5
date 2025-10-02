@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Baitaplythuyet5NguyenXuanHai" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Đổi màu ActionBar sang xanh -->
+        <item name="colorPrimary">@android:color/holo_blue_dark</item>
+        <item name="colorPrimaryDark">@android:color/holo_blue_dark</item>
+        <item name="colorAccent">@android:color/holo_blue_light</item>
+    </style>
+
+    <style name="Theme.Baitaplythuyet5NguyenXuanHai" parent="Base.Theme.Baitaplythuyet5NguyenXuanHai"/>
+</resources>
